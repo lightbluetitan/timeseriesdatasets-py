@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Caceres Rossi
+    given-names: Renzo
+    email: arenzocaceresrossi@gmail.com
+title: "timeseriesdatasets"
+version: 0.1.0
+date-released: 2026-02-23
+abstract: "A curated collection of time series datasets for data analysis, forecasting, statistical analysis, and machine learning in Python. Includes stock market prices, climate and weather data, energy consumption, air passengers, cryptocurrency, sensor readings, sales records, and more — sourced from Kaggle."
+keywords:
+  - time series
+  - datasets
+  - forecasting
+  - statistical analysis
+  - econometrics
+  - ARIMA
+  - machine learning
+  - data science
+  - kaggle
+license: MIT
+repository-code: "https://github.com/lightbluetitan/timeseriesdatasets-py"
+type: software

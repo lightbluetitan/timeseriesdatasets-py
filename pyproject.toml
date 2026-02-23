@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeseriesdatasets"
+version = "0.1.0"
+description = "A curated collection of time series datasets for data analysis, forecasting, statistical analysis, and machine learning in Python. It includes stock market prices, climate and weather data, energy consumption, air passengers, cryptocurrency, sensor readings, sales records, and more — sourced from Kaggle."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Renzo Caceres Rossi", email = "arenzocaceresrossi@gmail.com" }
+]
+maintainers = [
+    { name = "Renzo Caceres Rossi", email = "arenzocaceresrossi@gmail.com" }
+]
+requires-python = ">=3.8"
+keywords = [
+    "datasets",
+    "time series",
+    "forecasting",
+    "statistical analysis",
+    "econometrics",
+    "signal processing",
+    "autoregression",
+    "ARIMA",
+    "seasonality",
+    "trend analysis",
+    "data science",
+    "research",
+    "data analysis",
+    "stationarity",
+    "autocorrelation",
+    "regression",
+    "statistics",
+    "mathematics",
+    "machine learning",
+    "kaggle"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Natural Language :: English"
+]
+dependencies = [
+    "pandas>=1.5"
+]

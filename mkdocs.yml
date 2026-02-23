@@ -1,0 +1,17 @@
+site_name: timeseriesdatasets
+site_description: A curated collection of time series datasets for data analysis, forecasting, statistical analysis, and machine learning in Python.
+site_author: Renzo Caceres Rossi
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: indigo
+    accent: red
+
+nav:
+  - Home: index.md
+  - Examples: examples.md
