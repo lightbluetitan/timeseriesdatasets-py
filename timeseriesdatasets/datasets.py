@@ -31,7 +31,7 @@ DATASETS = {
         "filename": "yahoo_stock.csv",
         "source": "Kaggle",
         "url": "https://www.kaggle.com/datasets/arashnic/time-series-forecasting-with-yahoo-stock-price",
-        "license": "CC0: Public Domain ",
+        "license": "CC0: Public Domain",
         "description": "Yahoo stock price time series data for forecasting."
     },
 
@@ -55,48 +55,8 @@ DATASETS = {
         "filename": "dataset_tk.csv",
         "source": "Kaggle",
         "url": "https://www.kaggle.com/datasets/twinkle0705/state-wise-power-consumption-in-india",
-        "license": "CC0: Public Domain ",
+        "license": "CC0: Public Domain",
         "description": "State-wise power consumption time series in India from 2019 to 2020."
-    },
-
-    "asda_products": {
-        "filename": "All_Data_ASDA.csv",
-        "source": "Kaggle",
-        "url": "https://www.kaggle.com/datasets/declanmcalinden/time-series-uk-supermarket-data",
-        "license": "Apache 2.0",
-        "description": "ASDA supermarket product time series data in the UK."
-    },
-
-    "aldi_products": {
-        "filename": "All_Data_Aldi.csv",
-        "source": "Kaggle",
-        "url": "https://www.kaggle.com/datasets/declanmcalinden/time-series-uk-supermarket-data",
-        "license": "Apache 2.0",
-        "description": "Aldi supermarket product time series data in the UK."
-    },
-
-    "morrisons_products": {
-        "filename": "All_Data_Morrisons.csv",
-        "source": "Kaggle",
-        "url": "https://www.kaggle.com/datasets/declanmcalinden/time-series-uk-supermarket-data",
-        "license": "Apache 2.0",
-        "description": "Morrisons supermarket product time series data in the UK."
-    },
-
-    "sainsburys_products": {
-        "filename": "All_Data_Sains.csv",
-        "source": "Kaggle",
-        "url": "https://www.kaggle.com/datasets/declanmcalinden/time-series-uk-supermarket-data",
-        "license": "Apache 2.0 ",
-        "description": "Sainsbury's supermarket product time series data in the UK."
-    },
-
-    "tesco_products": {
-        "filename": "All_Data_Tesco.csv",
-        "source": "Kaggle",
-        "url": "https://www.kaggle.com/datasets/declanmcalinden/time-series-uk-supermarket-data",
-        "license": "Apache 2.0",
-        "description": "Tesco supermarket product time series data in the UK."
     },
 
     "netflix_stock": {
